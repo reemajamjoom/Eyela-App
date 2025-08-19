@@ -1,0 +1,819 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		03F1A3122D63858B00D86DB5 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = 03F1A3112D63858B00D86DB5 /* FirebaseAnalytics */; };
+		03F1A3142D63858B00D86DB5 /* FirebaseAnalyticsOnDeviceConversion in Frameworks */ = {isa = PBXBuildFile; productRef = 03F1A3132D63858B00D86DB5 /* FirebaseAnalyticsOnDeviceConversion */; };
+		03F1A3162D63858B00D86DB5 /* FirebaseAnalyticsWithoutAdIdSupport in Frameworks */ = {isa = PBXBuildFile; productRef = 03F1A3152D63858B00D86DB5 /* FirebaseAnalyticsWithoutAdIdSupport */; };
+		03F1A3182D63858B00D86DB5 /* FirebaseAppDistribution-Beta in Frameworks */ = {isa = PBXBuildFile; productRef = 03F1A3172D63858B00D86DB5 /* FirebaseAppDistribution-Beta */; };
+		03F1A31A2D63858B00D86DB5 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 03F1A3192D63858B00D86DB5 /* FirebaseAuth */; };
+		03F1A31C2D63858B00D86DB5 /* FirebaseAuthCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = 03F1A31B2D63858B00D86DB5 /* FirebaseAuthCombine-Community */; };
+		03F1A31E2D63858B00D86DB5 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 03F1A31D2D63858B00D86DB5 /* FirebaseCore */; };
+		03F1A3202D63858B00D86DB5 /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = 03F1A31F2D63858B00D86DB5 /* FirebaseCrashlytics */; };
+		03F1A3222D63858B00D86DB5 /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = 03F1A3212D63858B00D86DB5 /* FirebaseDatabase */; };
+		03F1A3242D63858B00D86DB5 /* FirebaseDynamicLinks in Frameworks */ = {isa = PBXBuildFile; productRef = 03F1A3232D63858B00D86DB5 /* FirebaseDynamicLinks */; };
+		03F1A3262D63858B00D86DB5 /* FirebaseFirestoreCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = 03F1A3252D63858B00D86DB5 /* FirebaseFirestoreCombine-Community */; };
+		03F1A3282D63858B00D86DB5 /* FirebaseFunctions in Frameworks */ = {isa = PBXBuildFile; productRef = 03F1A3272D63858B00D86DB5 /* FirebaseFunctions */; };
+		03F1A32A2D63858B00D86DB5 /* FirebaseFunctionsCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = 03F1A3292D63858B00D86DB5 /* FirebaseFunctionsCombine-Community */; };
+		03F1A32C2D63858B00D86DB5 /* FirebaseInstallations in Frameworks */ = {isa = PBXBuildFile; productRef = 03F1A32B2D63858B00D86DB5 /* FirebaseInstallations */; };
+		03F1A32E2D63858B00D86DB5 /* FirebasePerformance in Frameworks */ = {isa = PBXBuildFile; productRef = 03F1A32D2D63858B00D86DB5 /* FirebasePerformance */; };
+		03F1A3302D63858B00D86DB5 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = 03F1A32F2D63858B00D86DB5 /* FirebaseStorage */; };
+		03F1A3322D63858B00D86DB5 /* FirebaseStorageCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = 03F1A3312D63858B00D86DB5 /* FirebaseStorageCombine-Community */; };
+		03F1A33D2D63900700D86DB5 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 03F1A33C2D63900700D86DB5 /* FirebaseFirestore */; };
+		03F1A3432D6393E300D86DB5 /* FirebaseAppCheck in Frameworks */ = {isa = PBXBuildFile; productRef = 03F1A3422D6393E300D86DB5 /* FirebaseAppCheck */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0333BD502CEFB2A800126C32 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0333BD362CEFB2A500126C32 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0333BD3D2CEFB2A500126C32;
+			remoteInfo = Eyela;
+		};
+		0333BD5A2CEFB2A800126C32 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0333BD362CEFB2A500126C32 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0333BD3D2CEFB2A500126C32;
+			remoteInfo = Eyela;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0333BD3E2CEFB2A500126C32 /* Eyela.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Eyela.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0333BD4F2CEFB2A800126C32 /* EyelaTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = EyelaTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		0333BD592CEFB2A800126C32 /* EyelaUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = EyelaUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		039DFF8A2D88632D00E58043 /* Exceptions for "Eyela" folder in "Eyela" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 0333BD3D2CEFB2A500126C32 /* Eyela */;
+		};
+		03F1A3392D638B2D00D86DB5 /* Exceptions for "Eyela" folder in "EyelaTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"GoogleService-Info.plist",
+			);
+			target = 0333BD4E2CEFB2A800126C32 /* EyelaTests */;
+		};
+		03F1A33A2D638B2D00D86DB5 /* Exceptions for "Eyela" folder in "EyelaUITests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"GoogleService-Info.plist",
+			);
+			target = 0333BD582CEFB2A800126C32 /* EyelaUITests */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		0333BD402CEFB2A500126C32 /* Eyela */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				039DFF8A2D88632D00E58043 /* Exceptions for "Eyela" folder in "Eyela" target */,
+				03F1A3392D638B2D00D86DB5 /* Exceptions for "Eyela" folder in "EyelaTests" target */,
+				03F1A33A2D638B2D00D86DB5 /* Exceptions for "Eyela" folder in "EyelaUITests" target */,
+			);
+			path = Eyela;
+			sourceTree = "<group>";
+		};
+		0333BD522CEFB2A800126C32 /* EyelaTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = EyelaTests;
+			sourceTree = "<group>";
+		};
+		0333BD5C2CEFB2A800126C32 /* EyelaUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = EyelaUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0333BD3B2CEFB2A500126C32 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				03F1A3432D6393E300D86DB5 /* FirebaseAppCheck in Frameworks */,
+				03F1A3122D63858B00D86DB5 /* FirebaseAnalytics in Frameworks */,
+				03F1A32C2D63858B00D86DB5 /* FirebaseInstallations in Frameworks */,
+				03F1A32E2D63858B00D86DB5 /* FirebasePerformance in Frameworks */,
+				03F1A31C2D63858B00D86DB5 /* FirebaseAuthCombine-Community in Frameworks */,
+				03F1A31A2D63858B00D86DB5 /* FirebaseAuth in Frameworks */,
+				03F1A33D2D63900700D86DB5 /* FirebaseFirestore in Frameworks */,
+				03F1A3302D63858B00D86DB5 /* FirebaseStorage in Frameworks */,
+				03F1A3322D63858B00D86DB5 /* FirebaseStorageCombine-Community in Frameworks */,
+				03F1A3282D63858B00D86DB5 /* FirebaseFunctions in Frameworks */,
+				03F1A3162D63858B00D86DB5 /* FirebaseAnalyticsWithoutAdIdSupport in Frameworks */,
+				03F1A31E2D63858B00D86DB5 /* FirebaseCore in Frameworks */,
+				03F1A3262D63858B00D86DB5 /* FirebaseFirestoreCombine-Community in Frameworks */,
+				03F1A3202D63858B00D86DB5 /* FirebaseCrashlytics in Frameworks */,
+				03F1A32A2D63858B00D86DB5 /* FirebaseFunctionsCombine-Community in Frameworks */,
+				03F1A3222D63858B00D86DB5 /* FirebaseDatabase in Frameworks */,
+				03F1A3142D63858B00D86DB5 /* FirebaseAnalyticsOnDeviceConversion in Frameworks */,
+				03F1A3182D63858B00D86DB5 /* FirebaseAppDistribution-Beta in Frameworks */,
+				03F1A3242D63858B00D86DB5 /* FirebaseDynamicLinks in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0333BD4C2CEFB2A800126C32 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0333BD562CEFB2A800126C32 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0333BD352CEFB2A500126C32 = {
+			isa = PBXGroup;
+			children = (
+				0333BD402CEFB2A500126C32 /* Eyela */,
+				0333BD522CEFB2A800126C32 /* EyelaTests */,
+				0333BD5C2CEFB2A800126C32 /* EyelaUITests */,
+				03F1A33B2D63900700D86DB5 /* Frameworks */,
+				0333BD3F2CEFB2A500126C32 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		0333BD3F2CEFB2A500126C32 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0333BD3E2CEFB2A500126C32 /* Eyela.app */,
+				0333BD4F2CEFB2A800126C32 /* EyelaTests.xctest */,
+				0333BD592CEFB2A800126C32 /* EyelaUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		03F1A33B2D63900700D86DB5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0333BD3D2CEFB2A500126C32 /* Eyela */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0333BD632CEFB2A800126C32 /* Build configuration list for PBXNativeTarget "Eyela" */;
+			buildPhases = (
+				0333BD3A2CEFB2A500126C32 /* Sources */,
+				0333BD3B2CEFB2A500126C32 /* Frameworks */,
+				0333BD3C2CEFB2A500126C32 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				0333BD402CEFB2A500126C32 /* Eyela */,
+			);
+			name = Eyela;
+			packageProductDependencies = (
+				03F1A3112D63858B00D86DB5 /* FirebaseAnalytics */,
+				03F1A3132D63858B00D86DB5 /* FirebaseAnalyticsOnDeviceConversion */,
+				03F1A3152D63858B00D86DB5 /* FirebaseAnalyticsWithoutAdIdSupport */,
+				03F1A3172D63858B00D86DB5 /* FirebaseAppDistribution-Beta */,
+				03F1A3192D63858B00D86DB5 /* FirebaseAuth */,
+				03F1A31B2D63858B00D86DB5 /* FirebaseAuthCombine-Community */,
+				03F1A31D2D63858B00D86DB5 /* FirebaseCore */,
+				03F1A31F2D63858B00D86DB5 /* FirebaseCrashlytics */,
+				03F1A3212D63858B00D86DB5 /* FirebaseDatabase */,
+				03F1A3232D63858B00D86DB5 /* FirebaseDynamicLinks */,
+				03F1A3252D63858B00D86DB5 /* FirebaseFirestoreCombine-Community */,
+				03F1A3272D63858B00D86DB5 /* FirebaseFunctions */,
+				03F1A3292D63858B00D86DB5 /* FirebaseFunctionsCombine-Community */,
+				03F1A32B2D63858B00D86DB5 /* FirebaseInstallations */,
+				03F1A32D2D63858B00D86DB5 /* FirebasePerformance */,
+				03F1A32F2D63858B00D86DB5 /* FirebaseStorage */,
+				03F1A3312D63858B00D86DB5 /* FirebaseStorageCombine-Community */,
+				03F1A33C2D63900700D86DB5 /* FirebaseFirestore */,
+				03F1A3422D6393E300D86DB5 /* FirebaseAppCheck */,
+			);
+			productName = Eyela;
+			productReference = 0333BD3E2CEFB2A500126C32 /* Eyela.app */;
+			productType = "com.apple.product-type.application";
+		};
+		0333BD4E2CEFB2A800126C32 /* EyelaTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0333BD662CEFB2A800126C32 /* Build configuration list for PBXNativeTarget "EyelaTests" */;
+			buildPhases = (
+				0333BD4B2CEFB2A800126C32 /* Sources */,
+				0333BD4C2CEFB2A800126C32 /* Frameworks */,
+				0333BD4D2CEFB2A800126C32 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0333BD512CEFB2A800126C32 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				0333BD522CEFB2A800126C32 /* EyelaTests */,
+			);
+			name = EyelaTests;
+			packageProductDependencies = (
+			);
+			productName = EyelaTests;
+			productReference = 0333BD4F2CEFB2A800126C32 /* EyelaTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		0333BD582CEFB2A800126C32 /* EyelaUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0333BD692CEFB2A800126C32 /* Build configuration list for PBXNativeTarget "EyelaUITests" */;
+			buildPhases = (
+				0333BD552CEFB2A800126C32 /* Sources */,
+				0333BD562CEFB2A800126C32 /* Frameworks */,
+				0333BD572CEFB2A800126C32 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0333BD5B2CEFB2A800126C32 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				0333BD5C2CEFB2A800126C32 /* EyelaUITests */,
+			);
+			name = EyelaUITests;
+			packageProductDependencies = (
+			);
+			productName = EyelaUITests;
+			productReference = 0333BD592CEFB2A800126C32 /* EyelaUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0333BD362CEFB2A500126C32 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1610;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					0333BD3D2CEFB2A500126C32 = {
+						CreatedOnToolsVersion = 16.1;
+					};
+					0333BD4E2CEFB2A800126C32 = {
+						CreatedOnToolsVersion = 16.1;
+						TestTargetID = 0333BD3D2CEFB2A500126C32;
+					};
+					0333BD582CEFB2A800126C32 = {
+						CreatedOnToolsVersion = 16.1;
+						TestTargetID = 0333BD3D2CEFB2A500126C32;
+					};
+				};
+			};
+			buildConfigurationList = 0333BD392CEFB2A500126C32 /* Build configuration list for PBXProject "Eyela" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 0333BD352CEFB2A500126C32;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				03F1A3102D63858B00D86DB5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 0333BD3F2CEFB2A500126C32 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0333BD3D2CEFB2A500126C32 /* Eyela */,
+				0333BD4E2CEFB2A800126C32 /* EyelaTests */,
+				0333BD582CEFB2A800126C32 /* EyelaUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0333BD3C2CEFB2A500126C32 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0333BD4D2CEFB2A800126C32 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0333BD572CEFB2A800126C32 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0333BD3A2CEFB2A500126C32 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0333BD4B2CEFB2A800126C32 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0333BD552CEFB2A800126C32 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0333BD512CEFB2A800126C32 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0333BD3D2CEFB2A500126C32 /* Eyela */;
+			targetProxy = 0333BD502CEFB2A800126C32 /* PBXContainerItemProxy */;
+		};
+		0333BD5B2CEFB2A800126C32 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0333BD3D2CEFB2A500126C32 /* Eyela */;
+			targetProxy = 0333BD5A2CEFB2A800126C32 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0333BD612CEFB2A800126C32 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		0333BD622CEFB2A800126C32 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		0333BD642CEFB2A800126C32 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Eyela/Eyela.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_ASSET_PATHS = "\"Eyela/Preview Content\"";
+				DEVELOPMENT_TEAM = J8ANM98KAN;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Eyela/Info.plist;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 15.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.Eyela;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 2.1;
+			};
+			name = Debug;
+		};
+		0333BD652CEFB2A800126C32 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Eyela/Eyela.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_ASSET_PATHS = "\"Eyela/Preview Content\"";
+				DEVELOPMENT_TEAM = J8ANM98KAN;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Eyela/Info.plist;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 15.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.Eyela;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 2.1;
+			};
+			name = Release;
+		};
+		0333BD672CEFB2A800126C32 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = J8ANM98KAN;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				MACOSX_DEPLOYMENT_TARGET = 15.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.EyelaTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Eyela.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Eyela";
+				XROS_DEPLOYMENT_TARGET = 2.1;
+			};
+			name = Debug;
+		};
+		0333BD682CEFB2A800126C32 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = J8ANM98KAN;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				MACOSX_DEPLOYMENT_TARGET = 15.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.EyelaTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Eyela.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Eyela";
+				XROS_DEPLOYMENT_TARGET = 2.1;
+			};
+			name = Release;
+		};
+		0333BD6A2CEFB2A800126C32 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = J8ANM98KAN;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				MACOSX_DEPLOYMENT_TARGET = 15.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.EyelaUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_TARGET_NAME = Eyela;
+				XROS_DEPLOYMENT_TARGET = 2.1;
+			};
+			name = Debug;
+		};
+		0333BD6B2CEFB2A800126C32 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = J8ANM98KAN;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				MACOSX_DEPLOYMENT_TARGET = 15.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.EyelaUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_TARGET_NAME = Eyela;
+				XROS_DEPLOYMENT_TARGET = 2.1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0333BD392CEFB2A500126C32 /* Build configuration list for PBXProject "Eyela" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0333BD612CEFB2A800126C32 /* Debug */,
+				0333BD622CEFB2A800126C32 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0333BD632CEFB2A800126C32 /* Build configuration list for PBXNativeTarget "Eyela" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0333BD642CEFB2A800126C32 /* Debug */,
+				0333BD652CEFB2A800126C32 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0333BD662CEFB2A800126C32 /* Build configuration list for PBXNativeTarget "EyelaTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0333BD672CEFB2A800126C32 /* Debug */,
+				0333BD682CEFB2A800126C32 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0333BD692CEFB2A800126C32 /* Build configuration list for PBXNativeTarget "EyelaUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0333BD6A2CEFB2A800126C32 /* Debug */,
+				0333BD6B2CEFB2A800126C32 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		03F1A3102D63858B00D86DB5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.8.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		03F1A3112D63858B00D86DB5 /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 03F1A3102D63858B00D86DB5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		03F1A3132D63858B00D86DB5 /* FirebaseAnalyticsOnDeviceConversion */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 03F1A3102D63858B00D86DB5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsOnDeviceConversion;
+		};
+		03F1A3152D63858B00D86DB5 /* FirebaseAnalyticsWithoutAdIdSupport */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 03F1A3102D63858B00D86DB5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsWithoutAdIdSupport;
+		};
+		03F1A3172D63858B00D86DB5 /* FirebaseAppDistribution-Beta */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 03F1A3102D63858B00D86DB5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseAppDistribution-Beta";
+		};
+		03F1A3192D63858B00D86DB5 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 03F1A3102D63858B00D86DB5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		03F1A31B2D63858B00D86DB5 /* FirebaseAuthCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 03F1A3102D63858B00D86DB5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseAuthCombine-Community";
+		};
+		03F1A31D2D63858B00D86DB5 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 03F1A3102D63858B00D86DB5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		03F1A31F2D63858B00D86DB5 /* FirebaseCrashlytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 03F1A3102D63858B00D86DB5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCrashlytics;
+		};
+		03F1A3212D63858B00D86DB5 /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 03F1A3102D63858B00D86DB5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+		03F1A3232D63858B00D86DB5 /* FirebaseDynamicLinks */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 03F1A3102D63858B00D86DB5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDynamicLinks;
+		};
+		03F1A3252D63858B00D86DB5 /* FirebaseFirestoreCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 03F1A3102D63858B00D86DB5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseFirestoreCombine-Community";
+		};
+		03F1A3272D63858B00D86DB5 /* FirebaseFunctions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 03F1A3102D63858B00D86DB5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFunctions;
+		};
+		03F1A3292D63858B00D86DB5 /* FirebaseFunctionsCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 03F1A3102D63858B00D86DB5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseFunctionsCombine-Community";
+		};
+		03F1A32B2D63858B00D86DB5 /* FirebaseInstallations */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 03F1A3102D63858B00D86DB5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseInstallations;
+		};
+		03F1A32D2D63858B00D86DB5 /* FirebasePerformance */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 03F1A3102D63858B00D86DB5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebasePerformance;
+		};
+		03F1A32F2D63858B00D86DB5 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 03F1A3102D63858B00D86DB5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+		03F1A3312D63858B00D86DB5 /* FirebaseStorageCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 03F1A3102D63858B00D86DB5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseStorageCombine-Community";
+		};
+		03F1A33C2D63900700D86DB5 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 03F1A3102D63858B00D86DB5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		03F1A3422D6393E300D86DB5 /* FirebaseAppCheck */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 03F1A3102D63858B00D86DB5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAppCheck;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 0333BD362CEFB2A500126C32 /* Project object */;
+}
